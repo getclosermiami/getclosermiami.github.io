@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closer Collective</title>
+<meta name="description" content="Closer Collective — private intimacy coaching for individuals and couples in South Florida, from Delray Beach to Cutler Bay, and online.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Mr+Dafoe&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, discreet, confident — a South Florida wellness brand, never a nightclub.
+   IDEA: a Miami night sign above a calm, well-lit room — neon at the door, quiet inside.
+   PICTURE: the brand's neon sign set into a midnight band with a low sunset glow.
+   COLOUR and TYPE: Midnight Navy ground, Neon Pink lead, Miami Teal support, Sunset Orange spark; Montserrat headings, Inter body, Mr Dafoe only for script accents.
+   LAYOUT: full-width bands — hero, help, how it works, coaches, approach, FAQ, footer; one column on phones. */
+:root{color-scheme:dark;--bg:#0A0A2A;--bg2:#12123a;--card:#161645;--ink:#F8EAF5;--soft:#cfc6dc;--pink:#FF2D9B;--teal:#00E6E1;--sun:#FF9B33;--line:rgba(248,234,245,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--teal)}
+h1,h2,h3{font-family:Montserrat,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.alt{background:var(--bg2)}
+.script{font-family:'Mr Dafoe',cursive;color:var(--pink);font-weight:400;font-size:1.35em;text-shadow:0 0 14px rgba(255,45,155,.45)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn.primary{background:var(--pink);color:#fff;box-shadow:0 0 0 0 rgba(255,45,155,.6)}
+.btn.primary:hover{transform:translateY(-1px);box-shadow:0 0 24px rgba(255,45,155,.55)}
+.btn.ghost{border:2px solid var(--teal);color:var(--teal)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(10,10,42,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px max(5vw,18px);max-width:1280px;margin:0 auto;flex-wrap:wrap}
+.nav img{height:52px;width:auto}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+.nav ul a{color:var(--ink);text-decoration:none;font:600 15px Montserrat,sans-serif}
+.nav ul a:hover{color:var(--teal)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:clamp(40px,6vw,80px) max(5vw,18px) clamp(56px,8vw,104px);background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(255,155,51,.22),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 40%,rgba(255,45,155,.12),transparent 70%),var(--bg)}
+.hero .sign{width:min(900px,100%);margin:0 auto 18px;mix-blend-mode:screen}
+.tag{font:800 clamp(22px,3vw,32px)/1.2 Montserrat,sans-serif;margin:0 auto 14px}
+.tag span:nth-child(1){color:var(--teal)}.tag span:nth-child(2){color:var(--ink)}.tag span:nth-child(3){color:var(--pink)}
+.hero p.lead{font-size:18px;color:var(--soft);margin:0 auto 28px;text-wrap:balance}
+.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.price{margin-top:16px;font-size:14px;color:var(--soft)}
+
+/* help cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .ico{width:44px;height:44px;margin-bottom:14px}
+.card p{color:var(--soft);margin:0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px;margin-top:28px;counter-reset:s}
+.step{border-top:3px solid var(--teal);padding-top:18px}
+.step b{display:block;font:800 28px Montserrat,sans-serif;color:var(--teal);margin-bottom:6px}
+.step p{color:var(--soft)}
+.fee{white-space:nowrap;color:var(--ink);font-weight:600}
+
+/* founder */
+.founder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.portrait{border-radius:22px;overflow:hidden;box-shadow:0 0 0 3px var(--pink),0 0 40px rgba(255,45,155,.35)}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px;padding:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
+.note{font-size:14px;color:var(--soft);border-left:3px solid var(--sun);padding-left:12px}
+.photos{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;margin-top:22px}
+.photos img{border-radius:14px;width:100%;height:240px;object-fit:cover}
+
+/* research */
+.pubs{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}
+.pubs li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.pubs .t{font-weight:600}
+.pubs .m{font-size:14px;color:var(--soft)}
+.pubs .topic{display:inline-block;font-size:12px;font-weight:600;color:var(--bg);background:var(--teal);border-radius:6px;padding:1px 8px;margin-right:8px}
+.pubs .topic.sh{background:var(--pink);color:#fff}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font:700 18px Montserrat,sans-serif;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::after{content:"+";color:var(--pink);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft)}
+
+/* join + footer */
+.join{text-align:center}
+.join p{margin:0 auto 20px}
+footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14px;color:var(--soft)}
+.foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;max-width:1180px;margin:0 auto;align-items:center}
+.foot img{width:150px;border-radius:50%}
+.disc{font-size:13px;line-height:1.55;max-width:none}
+
+@media(max-width:760px){.founder,.foot{grid-template-columns:1fr}.nav ul{gap:14px}.nav ul li.hide-sm{display:none}.portrait{max-width:420px}.photos img{height:180px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a href="#top"><img src="logo-horizontal.png" alt="Closer Collective — South Florida Intimacy Coaching"></a>
+    <ul>
+      <li class="hide-sm"><a href="#coaching">Coaching</a></li>
+      <li class="hide-sm"><a href="#how">How It Works</a></li>
+      <li class="hide-sm"><a href="#why">Why Closer</a></li>
+      <li class="hide-sm"><a href="#faq">FAQ</a></li>
+      <li><a class="btn primary" href="#book">Book a Consultation</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <img class="sign" src="logo-neon.jpg" alt="Closer Collective neon sign — South Florida Intimacy Coaching">
+  <p class="tag"><span>Connect.</span> <span>Communicate.</span> <span>Get Closer.</span></p>
+  <p class="lead">Private intimacy coaching for individuals and couples.<br>Delray Beach to Cutler Bay, and online.</p>
+  <div class="ctas">
+    <a class="btn primary" href="#book">Book a 30-minute consultation</a>
+    <a class="btn ghost" href="#coaching">See how we help</a>
+  </div>
+  <p class="price">Consultations by Zoom · <span class="fee">$50</span></p>
+</section>
+
+<section class="band alt" id="coaching">
+  <div class="wrap">
+    <h2>What we help with</h2>
+    <p>Judgment-free coaching for adults who want more connection, more confidence and better communication, whether you're single, dating or in a relationship.</p>
+    <div class="grid">
+      <article class="card">
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#FF2D9B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 32l9-9 6 6 13-14"/><path d="M28 15h8v8"/></svg>
+        <h3>Intimacy optimization &amp; techniques</h3>
+        <p>For men who want practical, evidence-informed techniques and a clear plan to feel confident, present and connected.</p>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#00E6E1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="18" r="6"/><circle cx="28" cy="18" r="6"/><path d="M6 36c2-6 6-9 10-9s6 2 6 2 2-2 6-2 8 3 10 9"/></svg>
+        <h3>Couples: communication &amp; reconnection</h3>
+        <p>Rebuild closeness, talk openly about needs and desires, and bring back the spark — together.</p>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#00E6E1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 36S8 27.5 8 18a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9.5-14 18-14 18z"/></svg>
+        <h3>Dating &amp; relationships</h3>
+        <p>Single, dating or partnered: build confidence, say what you want and create the kind of connection you're looking for.</p>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#FF9B33" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="22" r="14"/><path d="M22 14v8l6 4"/></svg>
+        <h3>Life transitions</h3>
+        <p>After a new baby, a breakup or divorce, a health change or a stressful season — find your way back to connection.</p>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#FF2D9B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="10" width="32" height="22" rx="4"/><path d="M17 38h10M22 32v6"/></svg>
+        <h3>Women's coaching by Zoom</h3>
+        <p>Private online sessions on desire, confidence and communication, from wherever you're most comfortable.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Book a consultation</h3><p>A private 30-minute Zoom call to talk through where you are and what you want to change. <span class="fee">$50</span></p></div>
+      <div class="step"><b>2</b><h3>Get your follow-up plan</h3><p>Your consultation ends with a clear plan: your goals, a learning plan to reach them, and how many sessions we suggest — individual or couples, online or in person.</p></div>
+      <div class="step"><b>3</b><h3>Start your sessions</h3><p>One-hour coaching sessions, in person in South Florida or online. <span class="fee">$300 / session</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="why">
+  <div class="wrap">
+    <h2>Personal. Collaborative. <span class="script">Closer.</span></h2>
+    <p>Closer Collective isn't a program you follow. It's a partnership, built around you and shaped together.</p>
+    <div class="grid">
+      <article class="card"><h3>Personal to you</h3><p>Your goals, your pace, your relationship. No scripts and no one-size-fits-all plans: every session starts with what matters to you.</p></article>
+      <article class="card"><h3>Built together</h3><p>We work with you, not on you. You and your coach, and your partner if you come as a couple, shape the plan side by side and adjust it as you go.</p></article>
+      <article class="card"><h3>A growing collective</h3><p>Closer is a growing team of South Florida coaches who share ideas and experience, so you benefit from more than one perspective.</p></article>
+      <article class="card"><h3>Safe and private</h3><p>Conversation and education only, with no physical contact, and complete confidentiality under our <a href="conduct.html">Code of Conduct</a>.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="approach">
+  <div class="wrap">
+    <h2>Our approach</h2>
+    <p>Intimacy is part of health, and it deserves the same care. Our coaching draws on proven communication techniques, current research and real-life experience, and turns it into clear, judgment-free guidance you can use at home.</p>
+    <ul class="facts">
+      <li>Personal</li>
+      <li>Collaborative</li>
+      <li>Judgment-free</li>
+      <li>Private &amp; confidential</li>
+      <li>Individuals &amp; couples</li>
+      <li>In person or online</li>
+    </ul>
+    <p class="note">Our coaches are not licensed physicians or therapists. Closer Collective provides coaching and education, not medical care.</p>
+  </div>
+</section>
+
+<section class="band alt" id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Is this therapy?</summary><p>No. Coaching is practical, goal-focused education and support. It isn't psychotherapy or medical treatment. If something you share needs a therapist or a doctor, we'll tell you and help you find the right referral.</p></details>
+    <details><summary>Are your coaches doctors?</summary><p>No. No one at Closer Collective is a licensed physician or therapist, and we don't diagnose, treat or prescribe.</p></details>
+    <details><summary>Do you take health insurance?</summary><p>Not at present. Coaching is paid directly when you book.</p></details>
+    <details><summary>Is it confidential?</summary><p>Yes. What you share stays between you and your coach. We never record sessions without your written consent.</p></details>
+    <details><summary>Is there any physical contact?</summary><p>No. Coaching is conversation and education only. Every session follows our <a href="conduct.html">Code of Conduct</a>.</p></details>
+    <details><summary>Where do sessions happen?</summary><p>By Zoom anywhere, or in person across South Florida, from Delray Beach to Cutler Bay. Women's individual coaching is offered by Zoom.</p></details>
+    <details><summary>Who is it for?</summary><p>Adults 18 and over, whether you're single, dating, in a relationship or married — on your own or as a couple.</p></details>
+  </div>
+</section>
+
+<section class="band join" id="book">
+  <div class="wrap">
+    <h2>Ready to get <span class="script">closer</span>?</h2>
+    <p>Book a private 30-minute Zoom consultation for <span class="fee">$50</span>. You'll leave with a clear follow-up plan: your goals, a learning plan and the number of sessions we suggest. No pressure, no judgment.</p>
+    <p class="price">By booking you agree to our <a href="conduct.html">Code of Conduct &amp; Client Agreement</a>.</p>
+    <div class="ctas">
+      <a class="btn primary" href="mailto:hello@getclosermia.com?subject=Consultation%20request">Request a consultation</a>
+    </div>
+    <p class="price">Or email <b>hello@getclosermia.com</b></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <img src="emblem.jpg" alt="Closer Collective emblem">
+    <div>
+      <p><b style="color:var(--ink)">Closer Collective</b> · South Florida Intimacy Coaching · Delray Beach to Cutler Bay and online</p>
+      <p class="disc">Closer Collective provides coaching and education only. Our services are not medical care, therapy or a substitute for advice from a licensed healthcare professional. Our coaches are not licensed physicians and do not diagnose, treat or prescribe. Coaching is conversation-based with no physical contact. For adults 18+.</p>
+      <p>© <span id="yr">2026</span> Closer Collective · <a href="conduct.html">Code of Conduct</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById("yr").textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
