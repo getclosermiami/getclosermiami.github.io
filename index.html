@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Mr+Dafoe&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Mr+Dafoe&family=Michroma&display=swap" rel="stylesheet">
 <style>
 /* VOICE: warm, discreet, confident — a South Florida wellness brand, never a nightclub.
    IDEA: a Miami night sign above a calm, well-lit room — neon at the door, quiet inside.
@@ -28,11 +28,11 @@ p{margin:0 0 1em;max-width:68ch}
 .wrap{max-width:1180px;margin:0 auto}
 .band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
 .alt{background:var(--bg2)}
-.script{font-family:'Mr Dafoe',cursive;color:var(--pink);font-weight:400;font-size:1.35em;text-shadow:0 0 14px rgba(255,45,155,.45)}
+.script{font-family:'Mr Dafoe',cursive;color:var(--teal);font-weight:400;font-size:1.35em;text-shadow:0 0 14px rgba(0,230,225,.4)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none;transition:transform .15s,box-shadow .15s}
-.btn.primary{background:var(--pink);color:#fff;box-shadow:0 0 0 0 rgba(255,45,155,.6)}
-.btn.primary:hover{transform:translateY(-1px);box-shadow:0 0 24px rgba(255,45,155,.55)}
-.btn.ghost{border:2px solid var(--teal);color:var(--teal)}
+.btn.primary{background:var(--teal);color:#0A0A2A;box-shadow:0 0 0 0 rgba(0,230,225,.6)}
+.btn.primary:hover{transform:translateY(-1px);box-shadow:0 0 24px rgba(0,230,225,.5)}
+.btn.ghost{border:2px solid var(--sun);color:var(--sun)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 
 /* header */
@@ -45,8 +45,14 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,42,.92);backdrop-f
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 
 /* hero */
-.hero{position:relative;text-align:center;padding:clamp(40px,6vw,80px) max(5vw,18px) clamp(56px,8vw,104px);background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(255,155,51,.22),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 40%,rgba(255,45,155,.12),transparent 70%),var(--bg)}
-.hero .sign{width:min(900px,100%);margin:0 auto 18px;mix-blend-mode:screen}
+.hero{position:relative;text-align:center;padding:clamp(40px,6vw,80px) max(5vw,18px) clamp(56px,8vw,104px);background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(255,155,51,.22),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 40%,rgba(0,230,225,.10),transparent 70%),var(--bg)}
+.logo{display:flex;flex-direction:column;align-items:center;margin:0 auto 26px;font-weight:400}
+.lc{font-family:'Mr Dafoe',cursive;font-size:clamp(96px,15vw,170px);line-height:1;color:#7FFFFA;transform:rotate(-6deg);text-shadow:0 0 4px #00E6E1,0 0 18px #00E6E1,0 0 44px rgba(0,230,225,.55);padding:0 .2em}
+.lo{font-family:Michroma,sans-serif;font-size:clamp(18px,3vw,30px);letter-spacing:.38em;padding-left:.38em;color:var(--ink);margin-top:6px}
+.ls{font:600 clamp(14px,2vw,21px)/1.3 Inter,sans-serif;letter-spacing:.16em;padding-left:.16em;color:var(--pink);margin-top:20px}
+.mini{display:flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
+.mini b{font:400 34px 'Mr Dafoe',cursive;color:#7FFFFA;text-shadow:0 0 8px rgba(0,230,225,.6);transform:rotate(-6deg)}
+.mini i{font:normal 9px Michroma,sans-serif;letter-spacing:.32em;padding-left:.32em;color:var(--ink);margin-top:2px}
 .tag{font:800 clamp(22px,3vw,32px)/1.2 Montserrat,sans-serif;margin:0 auto 14px}
 .tag span:nth-child(1){color:var(--teal)}.tag span:nth-child(2){color:var(--ink)}.tag span:nth-child(3){color:var(--pink)}
 .hero p.lead{font-size:18px;color:var(--soft);margin:0 auto 28px;text-wrap:balance}
@@ -87,7 +93,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,42,.92);backdrop-f
 /* faq */
 details{border-bottom:1px solid var(--line);padding:6px 0}
 summary{cursor:pointer;font:700 18px Montserrat,sans-serif;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
-summary::after{content:"+";color:var(--pink);font-size:24px;line-height:1}
+summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{color:var(--soft)}
 
@@ -96,7 +102,7 @@ details p{color:var(--soft)}
 .join p{margin:0 auto 20px}
 footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14px;color:var(--soft)}
 .foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;max-width:1180px;margin:0 auto;align-items:center}
-.foot img{width:150px;border-radius:50%}
+.foot img{width:140px}
 .disc{font-size:13px;line-height:1.55;max-width:none}
 
 @media(max-width:760px){.founder,.foot{grid-template-columns:1fr}.nav ul{gap:14px}.nav ul li.hide-sm{display:none}.portrait{max-width:420px}.photos img{height:180px}}
@@ -107,7 +113,7 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
 
 <header>
   <nav class="nav" aria-label="Main">
-    <a href="#top"><img src="logo-horizontal.png" alt="Closer Collective — South Florida Intimacy Coaching"></a>
+    <a class="mini" href="#top" aria-label="Closer Collective home"><b>Closer</b><i>COLLECTIVE</i></a>
     <ul>
       <li class="hide-sm"><a href="#coaching">Coaching</a></li>
       <li class="hide-sm"><a href="#how">How It Works</a></li>
@@ -121,7 +127,7 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
 <main id="top">
 
 <section class="hero">
-  <img class="sign" src="logo-neon.jpg" alt="Closer Collective neon sign — South Florida Intimacy Coaching">
+  <h1 class="logo" aria-label="Closer Collective — South Florida Intimacy Coaching"><span class="lc">Closer</span><span class="lo">COLLECTIVE</span><span class="ls">SOUTH FLORIDA<br>INTIMACY COACHING</span></h1>
   <p class="tag"><span>Connect.</span> <span>Communicate.</span> <span>Get Closer.</span></p>
   <p class="lead">Private intimacy coaching for individuals and couples.<br>Delray Beach to Cutler Bay, and online.</p>
   <div class="ctas">
@@ -234,7 +240,7 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
 
 <footer>
   <div class="foot">
-    <img src="emblem.jpg" alt="Closer Collective emblem">
+    <div class="logo" style="margin:0;transform:scale(.55);transform-origin:left center" aria-hidden="true"><span class="lc" style="font-size:96px">Closer</span><span class="lo" style="font-size:18px">COLLECTIVE</span><span class="ls" style="font-size:14px">SOUTH FLORIDA<br>INTIMACY COACHING</span></div>
     <div>
       <p><b style="color:var(--ink)">Closer Collective</b> · South Florida Intimacy Coaching · Delray Beach to Cutler Bay and online</p>
       <p class="disc">Closer Collective provides coaching and education only. Our services are not medical care, therapy or a substitute for advice from a licensed healthcare professional. Our coaches are not licensed physicians and do not diagnose, treat or prescribe. Coaching is conversation-based with no physical contact. For adults 18+.</p>
