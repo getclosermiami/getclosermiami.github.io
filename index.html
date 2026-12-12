@@ -15,7 +15,7 @@
    PICTURE: the brand's neon sign set into a midnight band with a low sunset glow.
    COLOUR and TYPE: Midnight Navy ground, Neon Pink lead, Miami Teal support, Sunset Orange spark; Montserrat headings, Inter body, Mr Dafoe only for script accents.
    LAYOUT: full-width bands — hero, help, how it works, coaches, approach, FAQ, footer; one column on phones. */
-:root{color-scheme:dark;--bg:#0A0A2A;--bg2:#12123a;--card:#161645;--ink:#F8EAF5;--soft:#cfc6dc;--pink:#FF2D9B;--teal:#00E6E1;--sun:#FF9B33;--line:rgba(248,234,245,.14)}
+:root{color-scheme:dark;--bg:#0A0A2A;--bg2:#12123a;--card:#161645;--ink:#F8EAF5;--soft:#cfc6dc;--violet:#B44CFF;--teal:#19E6FF;--sun:#FF9B33;--line:rgba(248,234,245,.14)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -28,11 +28,11 @@ p{margin:0 0 1em;max-width:68ch}
 .wrap{max-width:1180px;margin:0 auto}
 .band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
 .alt{background:var(--bg2)}
-.script{font-family:'Mr Dafoe',cursive;color:var(--teal);font-weight:400;font-size:1.35em;text-shadow:0 0 14px rgba(0,230,225,.4)}
+.script{font-family:'Mr Dafoe',cursive;color:var(--teal);font-weight:400;font-size:1.35em;text-shadow:0 0 14px rgba(25,230,255,.4)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:700 16px Montserrat,sans-serif;text-decoration:none;transition:transform .15s,box-shadow .15s}
-.btn.primary{background:var(--teal);color:#0A0A2A;box-shadow:0 0 0 0 rgba(0,230,225,.6)}
-.btn.primary:hover{transform:translateY(-1px);box-shadow:0 0 24px rgba(0,230,225,.5)}
-.btn.ghost{border:2px solid var(--sun);color:var(--sun)}
+.btn.primary{background:var(--teal);color:#0A0A2A;box-shadow:0 0 0 0 rgba(25,230,255,.6)}
+.btn.primary:hover{transform:translateY(-1px);box-shadow:0 0 24px rgba(25,230,255,.5)}
+.btn.ghost{border:2px solid var(--violet);color:#D9A6FF;box-shadow:0 0 12px rgba(180,76,255,.35)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 
 /* header */
@@ -45,16 +45,17 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,42,.92);backdrop-f
 .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 
 /* hero */
-.hero{position:relative;text-align:center;padding:clamp(40px,6vw,80px) max(5vw,18px) clamp(56px,8vw,104px);background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(255,155,51,.22),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 40%,rgba(0,230,225,.10),transparent 70%),var(--bg)}
+.hero{position:relative;text-align:center;padding:clamp(40px,6vw,80px) max(5vw,18px) clamp(56px,8vw,104px);background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(180,76,255,.22),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 40%,rgba(25,230,255,.10),transparent 70%),var(--bg)}
 .logo{display:flex;flex-direction:column;align-items:center;margin:0 auto 26px;font-weight:400}
-.lc{font-family:'Mr Dafoe',cursive;font-size:clamp(96px,15vw,170px);line-height:1;color:#7FFFFA;transform:rotate(-6deg);text-shadow:0 0 4px #00E6E1,0 0 18px #00E6E1,0 0 44px rgba(0,230,225,.55);padding:0 .2em}
+.lc{font-family:'Mr Dafoe',cursive;font-size:clamp(96px,15vw,170px);line-height:1;color:#B8F7FF;transform:rotate(-6deg);text-shadow:0 0 4px #19E6FF,0 0 18px #19E6FF,0 0 44px rgba(25,230,255,.55);padding:0 .2em}
 .lo{font-family:Michroma,sans-serif;font-size:clamp(18px,3vw,30px);letter-spacing:.38em;padding-left:.38em;color:var(--ink);margin-top:6px}
-.ls{font:600 clamp(14px,2vw,21px)/1.3 Inter,sans-serif;letter-spacing:.16em;padding-left:.16em;color:var(--pink);margin-top:20px}
+.hollow{color:transparent;-webkit-text-stroke:1.5px #D9A6FF;filter:drop-shadow(0 0 3px #B44CFF) drop-shadow(0 0 12px rgba(180,76,255,.6))}
+.ls{font:600 clamp(14px,2vw,21px)/1.3 Inter,sans-serif;letter-spacing:.16em;padding-left:.16em;color:#E2C2FF;text-shadow:0 0 4px #B44CFF,0 0 14px #B44CFF,0 0 30px rgba(180,76,255,.6);margin-top:20px}
 .mini{display:flex;flex-direction:column;align-items:center;text-decoration:none;line-height:1}
-.mini b{font:400 34px 'Mr Dafoe',cursive;color:#7FFFFA;text-shadow:0 0 8px rgba(0,230,225,.6);transform:rotate(-6deg)}
+.mini b{font:400 34px 'Mr Dafoe',cursive;color:#B8F7FF;text-shadow:0 0 8px rgba(25,230,255,.6);transform:rotate(-6deg)}
 .mini i{font:normal 9px Michroma,sans-serif;letter-spacing:.32em;padding-left:.32em;color:var(--ink);margin-top:2px}
 .tag{font:800 clamp(22px,3vw,32px)/1.2 Montserrat,sans-serif;margin:0 auto 14px}
-.tag span:nth-child(1){color:var(--teal)}.tag span:nth-child(2){color:var(--ink)}.tag span:nth-child(3){color:var(--pink)}
+.tag span:nth-child(1){color:var(--teal)}.tag span:nth-child(2){color:var(--ink)}.tag span:nth-child(3){color:var(--violet)}
 .hero p.lead{font-size:18px;color:var(--soft);margin:0 auto 28px;text-wrap:balance}
 .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .price{margin-top:16px;font-size:14px;color:var(--soft)}
@@ -74,7 +75,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,42,.92);backdrop-f
 
 /* founder */
 .founder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
-.portrait{border-radius:22px;overflow:hidden;box-shadow:0 0 0 3px var(--pink),0 0 40px rgba(255,45,155,.35)}
+.portrait{border-radius:22px;overflow:hidden;box-shadow:0 0 0 3px var(--violet),0 0 40px rgba(180,76,255,.35)}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px;padding:0;list-style:none}
 .facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
@@ -88,7 +89,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,10,42,.92);backdrop-f
 .pubs .t{font-weight:600}
 .pubs .m{font-size:14px;color:var(--soft)}
 .pubs .topic{display:inline-block;font-size:12px;font-weight:600;color:var(--bg);background:var(--teal);border-radius:6px;padding:1px 8px;margin-right:8px}
-.pubs .topic.sh{background:var(--pink);color:#fff}
+.pubs .topic.sh{background:var(--violet);color:#fff}
 
 /* faq */
 details{border-bottom:1px solid var(--line);padding:6px 0}
@@ -143,27 +144,27 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
     <p>Judgment-free coaching for adults who want more connection, more confidence and better communication, whether you're single, dating or in a relationship.</p>
     <div class="grid">
       <article class="card">
-        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#FF2D9B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 32l9-9 6 6 13-14"/><path d="M28 15h8v8"/></svg>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#B44CFF" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 32l9-9 6 6 13-14"/><path d="M28 15h8v8"/></svg>
         <h3>Intimacy optimization &amp; techniques</h3>
         <p>For men who want practical, evidence-informed techniques and a clear plan to feel confident, present and connected.</p>
       </article>
       <article class="card">
-        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#00E6E1" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="18" r="6"/><circle cx="28" cy="18" r="6"/><path d="M6 36c2-6 6-9 10-9s6 2 6 2 2-2 6-2 8 3 10 9"/></svg>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#19E6FF" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="16" cy="18" r="6"/><circle cx="28" cy="18" r="6"/><path d="M6 36c2-6 6-9 10-9s6 2 6 2 2-2 6-2 8 3 10 9"/></svg>
         <h3>Couples: communication &amp; reconnection</h3>
         <p>Rebuild closeness, talk openly about needs and desires, and bring back the spark — together.</p>
       </article>
       <article class="card">
-        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#00E6E1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 36S8 27.5 8 18a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9.5-14 18-14 18z"/></svg>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#19E6FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 36S8 27.5 8 18a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9.5-14 18-14 18z"/></svg>
         <h3>Dating &amp; relationships</h3>
         <p>Single, dating or partnered: build confidence, say what you want and create the kind of connection you're looking for.</p>
       </article>
       <article class="card">
-        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#FF9B33" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="22" r="14"/><path d="M22 14v8l6 4"/></svg>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#19E6FF" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="22" r="14"/><path d="M22 14v8l6 4"/></svg>
         <h3>Life transitions</h3>
         <p>After a new baby, a breakup or divorce, a health change or a stressful season — find your way back to connection.</p>
       </article>
       <article class="card">
-        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#FF2D9B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="10" width="32" height="22" rx="4"/><path d="M17 38h10M22 32v6"/></svg>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#B44CFF" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="6" y="10" width="32" height="22" rx="4"/><path d="M17 38h10M22 32v6"/></svg>
         <h3>Women's coaching by Zoom</h3>
         <p>Private online sessions on desire, confidence and communication, from wherever you're most comfortable.</p>
       </article>
@@ -184,7 +185,7 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
 
 <section class="band alt" id="why">
   <div class="wrap">
-    <h2>Personal. Collaborative. <span class="script">Closer.</span></h2>
+    <h2><span class="hollow">Personal.</span> <span class="hollow">Collaborative.</span> <span class="script">Closer.</span></h2>
     <p>Closer Collective isn't a program you follow. It's a partnership, built around you and shaped together.</p>
     <div class="grid">
       <article class="card"><h3>Personal to you</h3><p>Your goals, your pace, your relationship. No scripts and no one-size-fits-all plans: every session starts with what matters to you.</p></article>
