@@ -106,6 +106,15 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
 .foot img{width:140px}
 .disc{font-size:13px;line-height:1.55;max-width:none}
 
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px;margin-top:28px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.plan.best{border:2px solid var(--violet);box-shadow:0 0 22px rgba(180,76,255,.3)}
+.plan .amt{font:800 34px Montserrat,sans-serif;color:var(--teal);margin:0}
+.plan .amt small{font:600 15px Inter,sans-serif;color:var(--soft)}
+.plan ul{margin:0;padding-left:1.1em;color:var(--soft)}
+.plan .tagline{font:700 12px Montserrat,sans-serif;letter-spacing:.14em;color:#D9A6FF;text-transform:uppercase;margin:0}
+.fine{font-size:14px;color:var(--soft);margin-top:24px}
+.dating{background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(180,76,255,.16),transparent 70%),var(--bg)}
 @media(max-width:760px){.founder,.foot{grid-template-columns:1fr}.nav ul{gap:14px}.nav ul li.hide-sm{display:none}.portrait{max-width:420px}.photos img{height:180px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
@@ -117,6 +126,7 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
     <a class="mini" href="#top" aria-label="Closer Collective home"><b>Closer</b><i>COLLECTIVE</i></a>
     <ul>
       <li class="hide-sm"><a href="#coaching">Coaching</a></li>
+      <li class="hide-sm"><a href="#dating">Dating</a></li>
       <li class="hide-sm"><a href="#how">How It Works</a></li>
       <li class="hide-sm"><a href="#why">Why Closer</a></li>
       <li class="hide-sm"><a href="#faq">FAQ</a></li>
@@ -142,7 +152,7 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
   <div class="wrap">
     <h2>What we help with</h2>
     <p>Judgment-free coaching for adults who want more connection, more confidence and better communication, whether you're single, dating or in a relationship.</p>
-    <div class="grid">
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))">
       <article class="card">
         <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#B44CFF" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M8 32l9-9 6 6 13-14"/><path d="M28 15h8v8"/></svg>
         <h3>Intimacy optimization &amp; techniques</h3>
@@ -168,7 +178,43 @@ footer{border-top:1px solid var(--line);padding:40px max(5vw,18px);font-size:14p
         <h3>Women's coaching by Zoom</h3>
         <p>Private online sessions on desire, confidence and communication, from wherever you're most comfortable.</p>
       </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="#B44CFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="6" width="20" height="32" rx="4"/><path d="M18 20l3 3 5-6"/></svg>
+        <h3>Dating profile makeovers</h3>
+        <p>Better photos, a bio that sounds like you and prompts that start real conversations. <a href="#dating">See packages</a></p>
+      </article>
     </div>
+  </div>
+</section>
+
+<section class="band dating" id="dating">
+  <div class="wrap">
+    <h2>Swipe smarter in 2027.</h2>
+    <p>Your dating profile is your first impression, and most people get about two seconds. Our dating coaches help you show up as <em>you</em>: the right photos, a bio that sounds like a real person, and prompts that start real conversations.</p>
+    <div class="grid">
+      <article class="card"><h3>Photos</h3><p>Which ones to lead with, which to cut, and what's missing.</p></article>
+      <article class="card"><h3>Bio &amp; prompts</h3><p>Rewritten in your voice, not a template.</p></article>
+      <article class="card"><h3>App strategy</h3><p>Hinge, Bumble, Tinder and more: which apps fit what you're looking for.</p></article>
+      <article class="card"><h3>First messages</h3><p>Openers that get replies, and moving from chat to a first date.</p></article>
+    </div>
+
+    <h3 style="margin-top:48px">One-time packages</h3>
+    <div class="plans">
+      <div class="plan"><p class="tagline">Start here</p><h3>Profile Review</h3><p class="amt">$75</p><ul><li>Written feedback on your photos, bio and prompts</li><li>Delivered within 3 days</li></ul></div>
+      <div class="plan"><p class="tagline">Most hands-on</p><h3>Profile Makeover</h3><p class="amt">$150</p><ul><li>60-minute Zoom</li><li>We rebuild your profile together, live</li></ul></div>
+      <div class="plan"><p class="tagline">Everything</p><h3>Full Refresh</h3><p class="amt">$250</p><ul><li>Profile Makeover</li><li>First-message coaching</li><li>2-week check-in</li></ul></div>
+    </div>
+
+    <h3 style="margin-top:48px">Dating Membership</h3>
+    <p>Dating apps change, photos get old and what you're looking for evolves. Membership keeps your profile fresh, with a coach in your corner all year.</p>
+    <div class="plans">
+      <div class="plan"><p class="tagline">Monthly</p><h3>Membership</h3><p class="amt">$15<small> / month</small></p><ul><li>Monthly profile tune-up: written feedback on any changes</li><li>Message help: up to 3 chat screenshots a month</li><li>10% off other Closer services</li><li>6-month minimum</li></ul></div>
+      <div class="plan best"><p class="tagline">Best value</p><h3>Annual Membership</h3><p class="amt">$99<small> / year</small></p><ul><li>Everything in Monthly</li><li>One 20-minute Zoom strategy session a year</li><li>Paid upfront, about $8 a month</li></ul></div>
+    </div>
+    <p style="margin-top:28px"><a class="btn primary" href="#book">Get started</a></p>
+
+    <p class="fine"><b>Your privacy:</b> your photos and screenshots are used only for your coaching and deleted afterward. We never share, post or keep them without your permission.</p>
+    <p class="fine">Monthly memberships have a 6-month minimum, then continue month to month until you cancel. Annual memberships renew yearly unless cancelled. You can cancel anytime after your minimum term. Dating coaching helps you present yourself well; we can't promise matches or outcomes. Coaching only, not therapy or counseling.</p>
   </div>
 </section>
 
